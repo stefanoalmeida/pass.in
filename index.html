@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pass.In</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="container">
+        <header>
+            <img src="assets/icons/logo.png" alt="Logomarca Pass In">
+        </header>
+        <div class="divisor"></div>
+        <div id="contact">
+            <h3>Inscrição</h3>
+            <form id="formulario" method="POST">
+                <div>
+                    <img src="assets/icons/circle-user-round.svg" alt="">
+                    <input type="text" name="nome" id="" placeholder="Nome completo">
+                </div>
+                <div>
+                    <img src="assets/icons/at-sign.svg" alt="">
+                    <input type="email" name="email" id="" placeholder="E-mail">
+                </div>
+                <button type="submit">realizar inscrição</button>
+            </form>
+        </div>
+        <div class="divisor"></div>
+        <main>
+            <h3>Participantes</h3>
+            <div>
+                <table>
+                    <thead>
+                        <th>Participante</th>
+                        <th>Data da inscrição</th>
+                        <th>Data do check-in</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                Stefano Almeida
+                                <span>stefano_almeida@email.com.br</span>
+                            </td>
+                            <td>há 2 dias</td>
+                            <td>há 10 minutos</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                João Ferreira
+                                <span>joao_ferreira@email.com.br</span>
+                            </td>
+                            <td>há 4 dias</td>
+                            <td>há 1 dia</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Márcia Freitas
+                                <span>marcia.freitas89@email.com.br</span>
+                            </td>
+                            <td>há 5 dias</td>
+                            <td>Confirmar check-in</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const td = document.querySelectorAll('td');
+
+        td.forEach(td => {
+            if (td.textContent === 'Confirmar check-in') {
+                td.style.color = '#9FF9CC';
+            }
+        });
+    </script>
+</body>
+
+</html>
